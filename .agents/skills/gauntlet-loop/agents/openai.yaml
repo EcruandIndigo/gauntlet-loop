@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence Gauntlet"
+  short_description: "Run bounded builder-critic quality loops"
+  default_prompt: "Use $gauntlet-loop to run an evidence-gated build and review loop for this task."
